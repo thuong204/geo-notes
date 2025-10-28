@@ -1,0 +1,13 @@
+{
+  "appId": "com.example.geonotes",
+  "appName": "geo-notes",
+  "webDir": "dist",
+  "plugins": {
+    "Geolocation": {
+      "permissions": {
+        "android": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"],
+        "ios": ["NSLocationWhenInUseUsageDescription"]
+      }
+    }
+  }
+}
